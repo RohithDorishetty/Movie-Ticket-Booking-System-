@@ -1,0 +1,215 @@
+================================================================
+MOVIE TICKET BOOKING & REVIEW SYSTEM (JAVA CONSOLE APPLICATION)
+================================================================
+
+
+------------------------------------------------------------
+PROJECT TITLE
+------------------------------------------------------------
+Console-Based Movie Ticket Booking & Review System
+
+
+------------------------------------------------------------
+PROJECT DESCRIPTION
+------------------------------------------------------------
+This project is a Java-based console application that simulates
+a real-world movie ticket booking and review system.
+
+The application allows users to:
+- Browse available movies
+- Select show timings
+- Book movie tickets
+- Manage wallet balance
+- Perform secure payments
+- View booking history
+- Add and read movie reviews
+
+The project is built using Core Java and emphasizes strong
+Object-Oriented Programming (OOP) principles, input validation,
+and exception handling.
+
+
+------------------------------------------------------------
+PROBLEM STATEMENT
+------------------------------------------------------------
+Many beginner-level Java projects lack real-world functionality
+such as secure payment handling, structured program flow,
+and proper validation.
+
+This project addresses those gaps by implementing an end-to-end
+movie booking system using only Core Java and console-based
+interaction, closely simulating real-life application behavior.
+
+
+------------------------------------------------------------
+FEATURES
+------------------------------------------------------------
+- Display of available movies with ticket prices
+- Show time selection:
+  - Morning
+  - Afternoon
+  - Evening
+- Seat availability tracking
+- Seat booking with validation
+- Wallet balance management
+- Wallet top-up functionality
+- Secure MPIN-based payment verification
+- Multiple payment methods:
+  - Bank Account
+  - UPI
+  - Credit Card
+- Payment blocking after three incorrect MPIN attempts
+- Booking history storage and display
+- Movie review and rating system
+- Center-aligned and colored console output
+- Robust exception handling for invalid user inputs
+
+
+------------------------------------------------------------
+TECHNOLOGIES USED
+------------------------------------------------------------
+Programming Language:
+- Java
+
+Core Concepts:
+- Object-Oriented Programming (OOP)
+- Interfaces
+- Abstract Classes
+- Inheritance
+- Polymorphism
+- Encapsulation
+- Exception Handling
+- Arrays
+- Static Members
+
+Tools & Environment:
+- IntelliJ IDEA / Eclipse
+- Java Console
+
+
+------------------------------------------------------------
+PROJECT STRUCTURE
+------------------------------------------------------------
+Main.java
+- Application entry point and console UI utilities
+
+Movie.java
+- Defines movie details such as name, price, and seat count
+
+Booking.java
+- Manages booking details and booking summary
+
+TicketBooking.java
+- Controls the complete ticket booking workflow
+
+PaymentMethod.java
+- Interface defining payment operations
+
+PaymentProcess.java
+- Handles wallet, MPIN verification, and payment logic
+
+BookingHistory.java
+- Stores and displays booking history
+
+Reviews.java
+- Manages movie reviews and ratings
+
+MovieReviewSystem.java
+- Provides menu-driven review functionality
+
+
+------------------------------------------------------------
+HOW THE PROJECT WORKS
+------------------------------------------------------------
+1. User selects a movie from the available list
+2. User chooses a preferred show time
+3. User enters the number of seats to book
+4. Booking summary is displayed
+5. System checks for an available payment method
+6. User links a payment method if none exists
+7. User sets a secure MPIN
+8. Wallet balance is verified
+9. Wallet top-up is performed if balance is insufficient
+10. Secure payment is processed using MPIN
+11. Seats are booked successfully
+12. Booking history is saved
+13. User may add or view movie reviews
+
+
+------------------------------------------------------------
+INSTALLATION / SETUP INSTRUCTIONS
+------------------------------------------------------------
+1. Install Java JDK (version 8 or higher)
+2. Download or clone the project repository
+3. Open the project in IntelliJ IDEA or Eclipse
+4. Ensure all `.java` files are in the same package
+5. Compile the project
+
+
+------------------------------------------------------------
+HOW TO RUN THE PROJECT
+------------------------------------------------------------
+Using Command Line:
+javac Main.java
+java Main
+
+OR
+
+Run `Main.java` directly from your IDE
+
+
+------------------------------------------------------------
+SAMPLE INPUT & OUTPUT
+------------------------------------------------------------
+Input:
+Select Movie: 1
+Select Show Time: Evening
+Enter seats to book: 2
+Enter MPIN: ****
+
+Output:
+Payment Successful!
+Ticket Booked Successfully!
+Remaining Seats: 98
+
+
+------------------------------------------------------------
+SCREENSHOTS
+------------------------------------------------------------
+Not included (Console-based application)
+
+Optional screenshots:
+- Home Menu Screen
+- Booking Summary Screen
+- Payment Confirmation Screen
+
+
+------------------------------------------------------------
+FUTURE ENHANCEMENTS
+------------------------------------------------------------
+- Database integration (MySQL)
+- User authentication and login system
+- Admin panel for movie management
+- Graphical User Interface using Java Swing or JavaFX
+- Real OTP generation
+- Multi-user support
+
+
+------------------------------------------------------------
+KNOWN ISSUES / LIMITATIONS
+------------------------------------------------------------
+- No database (data is not persistent)
+- OTP is hardcoded
+- Single-user wallet system
+- Console-based interface only
+
+
+------------------------------------------------------------
+LEARNING OUTCOMES
+------------------------------------------------------------
+- Strong understanding of Core Java and OOP concepts
+- Practical experience with interfaces and abstract classes
+- Implementation of exception handling in real scenarios
+- Designing structured console-based applications
+- Writing modular and maintainable Java code
+
